@@ -4,11 +4,11 @@ import { Button } from "@/components/ui/button";
 const Login = () => (
     <div className="min-h-screen flex items-center justify-center bg-gray-50">
         <div className="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
-            <h1 className="text-2xl font-bold mb-6 text-center">Login to MyTaxMate</h1>
+            <h1 className="text-2xl font-bold mb-6 text-center">Login to MyTaxSaver</h1>
             <form className="space-y-4">
                 <div>
                     <label className="block text-sm font-medium mb-1">Email</label>
-                    <input type="email" className="w-full p-2 border rounded" placeholder="you@example.com" />
+                    <input type="email" className="w-full p-2 border rounded" placeholder="support@mytaxsaver.com" />
                 </div>
                 <div>
                     <label className="block text-sm font-medium mb-1">Password</label>

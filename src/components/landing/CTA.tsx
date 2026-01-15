@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Phone } from "lucide-react";
+import AnimatedSection from "@/components/AnimatedSection";
 
 const CTA = () => {
   return (
@@ -11,40 +12,42 @@ const CTA = () => {
       </div>
 
       <div className="container mx-auto px-4 relative">
-        <div className="text-center max-w-3xl mx-auto">
+        <AnimatedSection animation="reveal-up" className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary-foreground mb-6">
             Ready to File Your Taxes?
           </h2>
-          <p className="text-lg md:text-xl text-primary-foreground/90 mb-8">
+          <p className="text-lg md:text-xl text-primary-foreground/90 mb-8 font-medium">
             Join 50,000+ happy customers and experience hassle-free tax filing today.
             Get started in less than 5 minutes!
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
             <Button
               size="lg"
               variant="secondary"
-              className="text-base px-8 gap-2 bg-background text-primary hover:bg-background/90"
+              className="text-base px-8 gap-2 bg-background text-primary hover:bg-background/90 shadow-xl transition-all hover:scale-105 h-14 rounded-2xl font-bold"
               asChild
             >
               <Link to="/signup">
                 Start Filing Now
-                <ArrowRight className="h-4 w-4" />
+                <ArrowRight className="h-5 w-5" />
               </Link>
             </Button>
             <a
               href="tel:9150166247"
-              className="flex items-center gap-2 text-primary-foreground hover:text-primary-foreground/80 transition-colors"
+              className="flex items-center gap-3 text-primary-foreground hover:text-white transition-all group scale-in delay-200"
             >
-              <Phone className="h-5 w-5" />
-              <span className="font-medium">Call us: 9150166247</span>
+              <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white/20 transition-all">
+                <Phone className="h-5 w-5" />
+              </div>
+              <span className="font-bold text-lg">9150166247</span>
             </a>
           </div>
 
-          <p className="mt-8 text-sm text-primary-foreground/70">
+          <p className="mt-10 text-sm text-primary-foreground/70 font-medium">
             No credit card required • Free tax summary • Cancel anytime
           </p>
-        </div>
+        </AnimatedSection>
       </div>
     </section>
   );

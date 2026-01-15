@@ -30,7 +30,7 @@ const PrivacyPolicy = () => {
                 "Financial Data: Income details, investment proofs, bank statements, and GST records.",
                 "Tax Documents: Form 16, salary slips, and other supporting documentation for filing.",
                 "Usage Data: Browser type, IP address, and interaction with our web tools.",
-                "Authentication: Login credentials for your MyTaxMate account."
+                "Authentication: Login credentials for your MyTaxSaver account."
             ]
         },
         {
@@ -98,7 +98,7 @@ const PrivacyPolicy = () => {
             id: "contact",
             title: "Privacy Queries",
             icon: HelpCircle,
-            content: "If you have any questions regarding this Privacy Policy or how your data is handled, please contact our Data Protection Officer at privacy@mytaxmate.in."
+            content: "If you have any questions regarding this Privacy Policy or how your data is handled, please contact our Data Protection Officer at support@mytaxsaver.in."
         }
     ];
 
@@ -118,7 +118,7 @@ const PrivacyPolicy = () => {
                         <span>Last Updated: {lastUpdated}</span>
                     </div>
                     <p className="mt-8 text-lg text-slate-600 max-w-2xl mx-auto">
-                        At MyTaxMate, we are committed to protecting your personal and financial information through transparent data practices and robust security.
+                        At MyTaxSaver, we are committed to protecting your personal and financial information through transparent data practices and robust security.
                     </p>
                 </div>
 

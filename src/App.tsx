@@ -19,6 +19,8 @@ import About from "./pages/About";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/Terms";
 import RefundPolicy from "./pages/RefundPolicy";
+import Contact from "./pages/Contact";
+
 
 const queryClient = new QueryClient();
 
@@ -45,6 +47,8 @@ const App = () => (
           <Route path="/privacy" element={<PrivacyPolicy />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/refund" element={<RefundPolicy />} />
+          <Route path="/contact" element={<Contact />} />
+
 
           {/* Redirect Login/Signup to Home so they open the Modal instead of 404 */}
           <Route path="/login" element={<Navigate to="/" replace />} />

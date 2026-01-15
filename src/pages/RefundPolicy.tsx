@@ -65,7 +65,7 @@ const RefundPolicy = () => {
             id: "disclaimer",
             title: "Important Disclaimer",
             icon: FileWarning,
-            content: "MyTaxMate acts as an intermediary for tax filing. We do not have control over government processing times or potential rejections by the Income Tax Department or GSTN. Such rejections do not qualify for a refund of our professional service fees."
+            content: "MyTaxSaver acts as an intermediary for tax filing. We do not have control over government processing times or potential rejections by the Income Tax Department or GSTN. Such rejections do not qualify for a refund of our professional service fees."
         },
         {
             id: "contact",
@@ -73,7 +73,7 @@ const RefundPolicy = () => {
             icon: Mail,
             content: "For all refund-related queries and requests, please reach out to our dedicated billing team:",
             contact: {
-                email: "support@mytaxmate.in",
+                email: "support@mytaxsaver.in",
                 subject: "Refund Request - [Your Order ID]"
             }
         }

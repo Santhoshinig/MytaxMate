@@ -9,77 +9,83 @@ import {
   TrendingUp,
   Lock
 } from "lucide-react";
+import AnimatedSection from "@/components/AnimatedSection";
 
 const Features = () => {
   const features = [
     {
       icon: Shield,
-      title: "100% Secure & Safe",
-      description: "Your data is encrypted and protected with bank-grade security measures.",
+      title: "100% Secure",
+      description: "Protected with bank-grade security measure.",
     },
     {
       icon: Zap,
       title: "Quick Processing",
-      description: "File your returns in minutes with our streamlined digital process.",
+      description: "File your returns in minutes digitally.",
     },
     {
       icon: Calculator,
-      title: "Accurate Calculations",
-      description: "AI-powered tax calculations ensure you get maximum deductions.",
+      title: "Accurate Logic",
+      description: "AI-powered calculations for deductions.",
     },
     {
       icon: HeadphonesIcon,
       title: "Expert Support",
-      description: "Get help from certified CAs whenever you need assistance.",
+      description: "Help from certified CAs when needed.",
     },
     {
       icon: Clock,
       title: "Real-time Tracking",
-      description: "Track your filing status and refund in real-time.",
+      description: "Track your filing status in real-time.",
     },
     {
       icon: FileCheck,
-      title: "All Forms Supported",
-      description: "From ITR-1 to ITR-7, we support all income tax return forms.",
+      title: "All Forms",
+      description: "From ITR-1 to ITR-7, we support all forms.",
     },
     {
       icon: TrendingUp,
-      title: "Tax Optimization",
-      description: "Smart suggestions to help you save more on taxes legally.",
+      title: "Optimization",
+      description: "Smart suggestions to save more legally.",
     },
     {
       icon: Lock,
-      title: "Government Compliant",
-      description: "Fully compliant with Income Tax Department regulations.",
+      title: "Govt Compliant",
+      description: "Fully compliant with IT regulations.",
     },
   ];
 
   return (
-    <section className="pt-4 pb-14 bg-background">
+    <section className="py-12 bg-background overflow-hidden">
       <div className="container mx-auto px-4">
-        <div className="text-center max-w-3xl mx-auto mb-12">
-          <Badge variant="outline" className="mb-4 border-primary/20 text-primary bg-primary/5 px-4 py-1">Why Choose Us</Badge>
-          <h2 className="text-3xl md:text-5xl font-extrabold tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-blue-700 via-primary to-purple-600 drop-shadow-sm pb-2 mb-4">
-            The Smart Way to File Taxes
+        <AnimatedSection animation="reveal-up" className="text-center max-w-3xl mx-auto mb-10">
+          <Badge variant="outline" className="mb-3 border-primary/20 text-primary bg-primary/5 px-4 py-1 text-[10px] font-black uppercase tracking-widest">Why Choose Us</Badge>
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-black tracking-normal text-transparent bg-clip-text bg-gradient-to-r from-blue-700 via-primary to-purple-600 drop-shadow-sm pb-1 mb-3 uppercase">
+            The Smart Way to File
           </h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">
-            Join thousands of satisfied customers who trust MyTaxMate for their tax needs.
+          <p className="text-sm md:text-base text-muted-foreground leading-relaxed font-medium">
+            Join thousands who trust MyTaxSaver for their tax needs.
           </p>
-        </div>
+        </AnimatedSection>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-5">
           {features.map((feature, index) => (
-            <div
+            <AnimatedSection
               key={feature.title}
-              className="group p-6 rounded-xl bg-card border border-border hover:border-primary/50 hover:shadow-lg transition-all duration-300"
-              style={{ animationDelay: `${index * 50}ms` }}
+              animation="scale-in"
+              delay={index * 100}
+              threshold={0.1}
             >
-              <div className="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-primary-foreground transition-colors duration-300">
-                <feature.icon className="h-6 w-6" />
+              <div
+                className="group p-5 rounded-2xl bg-card border border-border/40 hover:border-primary/40 hover:shadow-md transition-all duration-300 card-hover h-full"
+              >
+                <div className="w-9 h-9 rounded-lg bg-primary/5 text-primary flex items-center justify-center mb-3 group-hover:bg-primary group-hover:text-primary-foreground transition-all duration-300 group-hover:scale-110 shadow-inner">
+                  <feature.icon className="h-5 w-5" />
+                </div>
+                <h3 className="text-sm font-black text-[#111827] mb-1.5 transition-colors group-hover:text-primary uppercase tracking-normal">{feature.title}</h3>
+                <p className="text-xs text-muted-foreground font-medium leading-relaxed">{feature.description}</p>
               </div>
-              <h3 className="text-lg font-semibold text-foreground mb-2">{feature.title}</h3>
-              <p className="text-sm text-muted-foreground">{feature.description}</p>
-            </div>
+            </AnimatedSection>
           ))}
         </div>
       </div>

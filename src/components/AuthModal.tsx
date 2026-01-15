@@ -26,7 +26,7 @@ export function AuthModal({ defaultTab = "login", children }: AuthModalProps) {
             <DialogContent className="sm:max-w-[425px]">
                 <DialogHeader>
                     <DialogTitle className="text-2xl font-bold text-center text-primary">
-                        Welcome to MyTaxMate
+                        Welcome to MyTaxSaver
                     </DialogTitle>
                     <DialogDescription className="text-center">
                         Manage your taxes efficiently with our expert tools.
@@ -41,7 +41,7 @@ export function AuthModal({ defaultTab = "login", children }: AuthModalProps) {
                     <TabsContent value="login" className="space-y-4">
                         <div className="space-y-2">
                             <Label htmlFor="email">Email</Label>
-                            <Input id="email" type="email" placeholder="m@example.com" />
+                            <Input id="email" type="email" placeholder="support@mytaxsaver.in" />
                         </div>
                         <div className="space-y-2">
                             <Label htmlFor="password">Password</Label>
@@ -60,7 +60,7 @@ export function AuthModal({ defaultTab = "login", children }: AuthModalProps) {
                         </div>
                         <div className="space-y-2">
                             <Label htmlFor="signup-email">Email</Label>
-                            <Input id="signup-email" type="email" placeholder="m@example.com" />
+                            <Input id="signup-email" type="email" placeholder="support@mytaxsaver.in" />
                         </div>
                         <div className="space-y-2">
                             <Label htmlFor="signup-password">Password</Label>

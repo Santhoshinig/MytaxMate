@@ -12,7 +12,7 @@ const Signup = () => (
                 </div>
                 <div>
                     <label className="block text-sm font-medium mb-1">Email</label>
-                    <input type="email" className="w-full p-2 border rounded" placeholder="you@example.com" />
+                    <input type="email" className="w-full p-2 border rounded" placeholder="support@mytaxsaver.com" />
                 </div>
                 <div>
                     <label className="block text-sm font-medium mb-1">Password</label>

@@ -1,124 +1,135 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { CheckCircle2, TrendingUp, ShieldCheck } from "lucide-react";
+import { CheckCircle2, Star } from "lucide-react";
 import { AuthModal } from "@/components/AuthModal";
+import AnimatedSection from "@/components/AnimatedSection";
 
 const Hero = () => {
   return (
-    <section className="relative overflow-hidden bg-background">
-      <div className="container mx-auto px-4 pt-20 md:pt-32 pb-10 relative min-h-[90vh] flex flex-col justify-center">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+    <section className="relative overflow-hidden bg-white">
+      {/* Background Orbs */}
+      <div className="absolute top-0 -left-10 w-96 h-96 bg-blue-50/50 rounded-full blur-[120px]" />
+      <div className="absolute bottom-0 -right-10 w-96 h-96 bg-purple-50/30 rounded-full blur-[120px]" />
+
+      <div className="container mx-auto px-4 pt-12 md:pt-16 pb-12 relative flex flex-col min-h-[calc(100vh-80px)]">
+        <div className="grid lg:grid-cols-2 gap-12 items-center flex-1">
           {/* Left Content */}
-          <div className="space-y-6 lg:order-1 fade-in-up z-10">
+          <div className="space-y-6 lg:order-1 z-10 flex flex-col justify-center">
 
-            <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm text-sm font-semibold text-foreground border border-border">
-              <span className="text-green-600 font-bold">₹1766.69 Cr</span> Refund processed this year
+
+
+            <div className="space-y-3">
+              <AnimatedSection animation="reveal-up" delay={100}>
+                <h1 className="text-3xl md:text-4xl lg:text-[42px] font-black text-[#111827] mb-2 leading-[1.1] tracking-normal whitespace-nowrap">
+                  Hire a Tax Expert
+                </h1>
+              </AnimatedSection>
+
+              <AnimatedSection animation="reveal-up" delay={400}>
+                <p className="text-sm md:text-base text-muted-foreground max-w-md leading-relaxed font-medium">
+                  Experience seamless tax filing with India's most trusted compliance platform. Fast, accurate, and completely digital.
+                </p>
+              </AnimatedSection>
             </div>
 
-            <div className="space-y-2 fade-in-up delay-100">
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-foreground leading-[1.1] tracking-tight">
-                Hire a <span className="text-foreground">Tax Expert</span>
-              </h1>
-
-            </div>
-
-            {/* CTA Boxes */}
-            <div className="grid sm:grid-cols-2 gap-6 mt-6 max-w-2xl fade-in-up delay-200">
-              {/* Box 1: GST Filing */}
-              <div className="bg-white rounded-3xl p-6 shadow-card border border-transparent hover:border-primary/20 transition-all duration-300 hover:shadow-lg text-left h-full flex flex-col justify-between">
-                <div>
-                  <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mb-4 animate-float">
-                    <img src="https://cdn-icons-png.flaticon.com/512/2910/2910791.png" alt="GST" className="w-6 h-6" />
+            {/* CTA Cards Row */}
+            <div className="grid sm:grid-cols-2 gap-6 mt-2 max-w-xl">
+              {/* Card 1: Expert GST Filing */}
+              <AnimatedSection animation="reveal-up" delay={500}>
+                <div className="bg-white rounded-[32px] p-6 shadow-card border border-border/40 hover:border-primary/20 transition-all duration-300 card-hover text-left flex flex-col h-full ring-1 ring-black/[0.01]">
+                  <div className="w-10 h-10 bg-[#fff7ed] rounded-xl flex items-center justify-center mb-4 shadow-inner">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2910/2910791.png" alt="GST" className="w-5 h-5" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-1">GST Filing</h3>
-                  <p className="text-muted-foreground font-medium">Starts @ ₹199*</p>
+                  <h3 className="text-xl font-black text-[#111827] mb-1 tracking-tight">Expert GST Filing</h3>
+                  <p className="text-[13px] text-muted-foreground font-medium mb-6 leading-relaxed">
+                    GST filing starts at Rs 199*
+                  </p>
+                  <AuthModal defaultTab="signup">
+                    <Button className="w-full bg-[#2563eb] hover:bg-[#1d4ed8] text-white font-black h-11 rounded-xl text-[13px] shadow-lg shadow-blue-500/20 uppercase tracking-wide mt-auto">
+                      Hire Now
+                    </Button>
+                  </AuthModal>
                 </div>
-                <AuthModal defaultTab="signup">
-                  <Button className="w-full mt-6 bg-primary hover:bg-primary/90 text-white font-bold h-12 rounded-xl text-base">
-                    Hire Now
-                  </Button>
-                </AuthModal>
-              </div>
+              </AnimatedSection>
 
-              {/* Box 2: CRM */}
-              <div className="bg-white rounded-3xl p-6 shadow-card border border-transparent hover:border-primary/20 transition-all duration-300 hover:shadow-lg text-left h-full flex flex-col justify-between">
-                <div>
-                  <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-4 animate-float delay-500">
-                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135679.png" alt="CRM" className="w-6 h-6" />
+              {/* Card 2: Mayon CRM */}
+              <AnimatedSection animation="reveal-up" delay={700}>
+                <div className="bg-white rounded-[32px] p-6 shadow-card border border-border/40 hover:border-primary/20 transition-all duration-300 card-hover text-left flex flex-col h-full ring-1 ring-black/[0.01]">
+                  <div className="w-10 h-10 bg-[#eff6ff] rounded-xl flex items-center justify-center mb-4 shadow-inner">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135679.png" alt="CRM" className="w-5 h-5" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-1">Free Mayo CRM</h3>
-                  <p className="text-muted-foreground font-medium">For registered users</p>
+                  <h3 className="text-xl font-black text-[#111827] mb-1 tracking-tight">Mayon CRM</h3>
+                  <p className="text-[13px] text-muted-foreground font-medium mb-6 leading-relaxed">
+                    For registered users
+                  </p>
+                  <AuthModal defaultTab="signup">
+                    <Button className="w-full bg-[#2563eb] hover:bg-[#1d4ed8] text-white font-black h-11 rounded-xl text-[13px] shadow-lg shadow-blue-500/20 uppercase tracking-wide mt-auto">
+                      Book Now
+                    </Button>
+                  </AuthModal>
                 </div>
-                <AuthModal defaultTab="signup">
-                  <Button className="w-full mt-6 bg-primary hover:bg-primary/90 text-white font-bold h-12 rounded-xl text-base">
-                    Book Now
-                  </Button>
-                </AuthModal>
-              </div>
+              </AnimatedSection>
             </div>
           </div>
 
-          {/* Right Content - Image */}
-          <div className="relative flex justify-center lg:justify-end order-1 lg:order-2 mb-8 lg:mb-0 animate-fade-in delay-200">
-            {/* Main Image */}
-            <div className="relative z-10 w-full max-w-[300px] md:max-w-[400px] lg:max-w-full">
-              <img
-                src="/hero-girl.jpg"
-                alt="Happy Customer"
-                className="object-cover w-full h-auto rounded-3xl shadow-2xl transition-transform duration-500 hover:scale-[1.01]"
-              />
+          {/* Right Content - Image with Mask */}
+          <AnimatedSection animation="scale-in" delay={200} className="relative flex justify-center lg:justify-end order-1 lg:order-2 mb-6 lg:mb-0">
+            {/* Pill-shaped Container for Image */}
+            <div className="relative z-10 w-full max-w-[350px] md:max-w-[450px] lg:max-w-[550px]">
+              <div className="relative overflow-hidden aspect-[4/3] rounded-[80px] md:rounded-[120px] shadow-2xl border-[8px] border-white group">
+                <img
+                  src="/hero-girl.jpg"
+                  alt="Happy Taxpayer"
+                  className="object-cover w-full h-full transition-transform duration-1000 group-hover:scale-110"
+                />
+              </div>
 
               {/* Floating Refund Card */}
-              <div className="absolute top-1/4 -left-4 md:-left-10 bg-white/90 backdrop-blur-md p-3 md:p-4 rounded-xl shadow-xl border border-white/20 hidden sm:block animate-scale-in delay-500 hover:scale-105 transition-transform duration-300">
+              <div className="absolute top-1/2 -left-8 -translate-y-1/2 bg-white p-6 rounded-[28px] shadow-elevated border border-white/60 hidden sm:block animate-float z-20">
                 <div className="text-center">
-                  <p className="text-xs md:text-sm text-muted-foreground mb-1">Total Refund</p>
-                  <p className="text-xl md:text-2xl font-bold text-primary">₹88,906</p>
-                  <div className="flex items-center gap-2 mt-2 text-xs text-green-600 bg-green-50 px-2 py-1 rounded-full w-fit mx-auto">
-                    <CheckCircle2 className="w-3 h-3" />
-                    Auto applying deductions
+                  <p className="text-[11px] text-muted-foreground font-bold uppercase tracking-[0.2em] mb-2">Total Refund</p>
+                  <p className="text-[36px] font-black text-[#2563eb] leading-none mb-3">₹88,906</p>
+                  <div className="flex items-center gap-1.5 text-[10px] text-[#16a34a] bg-[#f0fdf4] px-4 py-1.5 rounded-full w-fit mx-auto font-black uppercase tracking-tight border border-green-100/50">
+                    <CheckCircle2 className="w-3.5 h-3.5" />
+                    Auto deductions
                   </div>
                 </div>
               </div>
             </div>
-          </div>
+          </AnimatedSection>
         </div>
-        {/* Trust Bar / Stats Footer */}
-        <div className="mt-16 md:mt-20 border-t border-border pt-8 animate-fade-in delay-300">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 items-center text-center md:text-left">
 
-            {/* Live Filing Status */}
-            <div className="md:col-span-1 space-y-2">
-              <p className="text-sm text-muted-foreground font-medium">We are now live for ITR filing on</p>
-              <div className="flex justify-center md:justify-start gap-4 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
-                <img src="https://cdn-icons-png.flaticon.com/512/906/906377.png" alt="Teams" className="h-6 w-6" />
-                <img src="https://cdn-icons-png.flaticon.com/512/3670/3670051.png" alt="WhatsApp" className="h-6 w-6" />
-                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111615.png" alt="Slack" className="h-6 w-6" />
+        {/* Stats / Trust Bar */}
+        <AnimatedSection animation="reveal-up" delay={900} className="mt-8 pt-8 border-t border-slate-100">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center text-center md:text-left">
+            <div className="space-y-2">
+              <p className="text-[12px] font-medium text-slate-500">We are now live for ITR filing on</p>
+              <div className="flex items-center justify-center md:justify-start gap-4 grayscale opacity-70">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Microsoft_Office_Teams_%282018%E2%80%93present%29.svg" alt="Teams" className="h-5 w-5" />
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" className="h-5 w-5" />
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Slack_icon_2019.svg" alt="Slack" className="h-5 w-5" />
               </div>
             </div>
 
-            {/* Stat 1 */}
-            <div className="flex flex-col items-center md:items-start">
-              <div className="flex items-center gap-1">
-                <span className="text-2xl font-bold text-foreground">★ 4.9/5</span>
+            <div className="space-y-1">
+              <div className="flex items-center justify-center md:justify-start gap-1">
+                <Star className="h-5 w-5 fill-[#1e293b] text-[#1e293b]" />
+                <span className="text-2xl font-black text-[#1e293b] tracking-normal">4.9/5</span>
               </div>
-              <p className="text-sm text-muted-foreground">45K+ Reviews</p>
+              <p className="text-[12px] font-medium text-slate-500 uppercase tracking-normal">45K+ Reviews</p>
             </div>
 
-            {/* Stat 2 */}
-            <div className="flex flex-col items-center md:items-start">
-              <span className="text-2xl font-bold text-foreground">₹1,050 Cr+</span>
-              <p className="text-sm text-muted-foreground">Refunds delivered last year</p>
+            <div className="space-y-1">
+              <span className="text-2xl font-black text-[#1e293b] tracking-normal">₹1,050 Cr+</span>
+              <p className="text-[12px] font-medium text-slate-500 uppercase tracking-normal">Refunds delivered last year</p>
             </div>
 
-            {/* Stat 3 */}
-            <div className="flex flex-col items-center md:items-start">
-              <span className="text-2xl font-bold text-foreground">7.5 M+</span>
-              <p className="text-sm text-muted-foreground">Users Trust Us</p>
+            <div className="space-y-1">
+              <span className="text-2xl font-black text-[#1e293b] tracking-normal">7.5 M+</span>
+              <p className="text-[12px] font-medium text-slate-500 uppercase tracking-normal">Users Trust Us</p>
             </div>
-
           </div>
-        </div>
+        </AnimatedSection>
       </div>
     </section>
   );

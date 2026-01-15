@@ -25,13 +25,13 @@ const Terms = () => {
             id: "acceptance",
             title: "Acceptance of Terms",
             icon: CheckCircle2,
-            content: "By accessing or using MyTaxMate, you agree to comply with these Terms & Conditions. These terms govern your use of our platform, including our website, mobile application, and any other services provided by us. If you do not agree to these terms, please do not use our services."
+            content: "By accessing or using MyTaxSaver, you agree to comply with these Terms & Conditions. These terms govern your use of our platform, including our website, mobile application, and any other services provided by us. If you do not agree to these terms, please do not use our services."
         },
         {
             id: "eligibility",
             title: "Eligibility",
             icon: ShieldCheck,
-            content: "You must be at least 18 years of age and possess the legal authority to enter into these terms. By using MyTaxMate, you represent and warrant that you meet these eligibility requirements and that all information you provide is accurate."
+            content: "You must be at least 18 years of age and possess the legal authority to enter into these terms. By using MyTaxSaver, you represent and warrant that you meet these eligibility requirements and that all information you provide is accurate."
         },
         {
             id: "services",
@@ -42,7 +42,7 @@ const Terms = () => {
                 "GST Filing & Compliance management.",
                 "Financial Calculators & Decision-making tools.",
                 "Expert-Assisted Services and Tax Advisory.",
-                "Free MAYON CRM (subject to registration and active account status)."
+                "Free Mayon CRM (subject to registration and active account status)."
             ]
         },
         {
@@ -66,7 +66,7 @@ const Terms = () => {
             id: "liability",
             title: "Limitation of Liability",
             icon: AlertTriangle,
-            content: "MyTaxMate and its affiliates shall not be held responsible for:",
+            content: "MyTaxSaver and its affiliates shall not be held responsible for:",
             items: [
                 "Any penalties, interest, or legal consequences arising from incorrect or delayed information provided by the user.",
                 "Government portal downtime, technical glitches, or processing delays by tax authorities.",
@@ -78,7 +78,7 @@ const Terms = () => {
             id: "property",
             title: "Intellectual Property",
             icon: Scale,
-            content: "All content, logos, trademarks, and software on MyTaxMate are the exclusive property of MyTaxMate or its licensors. You are granted a limited, non-exclusive license to use the platform for its intended purpose. Unauthorized reproduction or distribution is strictly prohibited."
+            content: "All content, logos, trademarks, and software on MyTaxSaver are the exclusive property of MyTaxSaver or its licensors. You are granted a limited, non-exclusive license to use the platform for its intended purpose. Unauthorized reproduction or distribution is strictly prohibited."
         },
         {
             id: "governing-law",
@@ -90,13 +90,13 @@ const Terms = () => {
             id: "changes",
             title: "Changes to Terms",
             icon: RefreshCcw,
-            content: "MyTaxMate reserves the right to update or modify these Terms & Conditions at any time without prior notice. Continued use of the platform after such changes constitutes your acceptance of the new terms. We recommend reviewing this page periodically."
+            content: "MyTaxSaver reserves the right to update or modify these Terms & Conditions at any time without prior notice. Continued use of the platform after such changes constitutes your acceptance of the new terms. We recommend reviewing this page periodically."
         },
         {
             id: "contact",
             title: "Contact Information",
             icon: HelpCircle,
-            content: "If you have any questions or concerns regarding these Terms & Conditions, please reach out to our legal team at legal@mytaxmate.com or through our support portal."
+            content: "If you have any questions or concerns regarding these Terms & Conditions, please reach out to our legal team at support@mytaxsaver.in or through our support portal."
         }
     ];
 
@@ -155,7 +155,7 @@ const Terms = () => {
                 <Card className="mt-20 border-primary/20 bg-primary/5 shadow-none fade-in-up">
                     <CardContent className="p-8 text-center space-y-4">
                         <p className="text-slate-700 font-medium italic">
-                            "By continuing to use MyTaxMate, you acknowledge that you have read, understood, and agreed to be bound by these Terms and Conditions."
+                            "By continuing to use MyTaxSaver, you acknowledge that you have read, understood, and agreed to be bound by these Terms and Conditions."
                         </p>
                     </CardContent>
                 </Card>
